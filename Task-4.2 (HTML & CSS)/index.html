@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Position Property Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <nav class="navbar">
+    <span class="brand">My Website</span>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Profile</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="content">
+    <h2>Scroll Down</h2>
+    <p>Keep scrolling to see sticky and fixed positions in action.</p>
+
+    <!-- Profile Card -->
+    <div class="card-wrapper">
+      <div class="card">
+        <!-- NEW Badge (absolute) -->
+        <span class="badge">NEW</span>
+        <img
+          src="./asserts/IMG-20211224-WA0010.jpg"
+          alt="Profile"
+          class="avatar"
+        />
+        <h3 class="card-name">A Ramesh Kumar Reddy</h3>
+        <p class="card-role">Associate Software Engineer</p>
+      </div>
+    </div>
+
+    <!-- Scroll filler text -->
+    <div class="scroll-text">
+      <p>Scroll content...</p>
+      <p>Scroll content...</p>
+      <p>Scroll content...</p>
+      <p>Scroll content...</p>
+      <p>Scroll content...</p>
+    </div>
+  </main>
+
+  <!-- Fixed black section (bottom) -->
+  <div class="black-bottom"></div>
+
+  <!-- Fixed Help Button (bottom-right) -->
+  <button class="help-btn">Help</button>
+
+
+</body>
+</html>

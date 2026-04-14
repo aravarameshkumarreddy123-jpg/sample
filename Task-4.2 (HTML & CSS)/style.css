@@ -1,0 +1,150 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  background-size: cover;
+  color: #111;
+}
+
+.navbar {
+  position: sticky;          /* sticks when scrolled to */
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 14px 20px;
+  color: #fff;
+}
+
+.brand {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+.content {
+  padding: 20px 16px;
+  background-color:#fff
+  background-size cover;
+}
+
+.content h2 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.content > p {
+  font-size: 0.85rem;
+  color: #444;
+  margin-bottom: 24px;
+}
+
+.card-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0 30px;
+}
+
+.card {
+  position: relative;        /* anchor for the absolute badge */
+  width: 200px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  padding: 16px 12px 12px;
+  text-align: center;
+}
+
+.badge {
+  position: absolute;        /* positioned relative to .card */
+  top: 10px;
+  right: -6px;
+  background-color: #e00;
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  padding: 3px 8px;
+  border-radius: 12px;
+  letter-spacing: 0.5px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.card-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.card-role {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+
+.scroll-text {
+  margin-top: 10px;
+}
+
+.scroll-text p {
+  font-size: 0.85rem;
+  color: #333;
+  line-height: 2;
+}
+
+
+.help-btn {
+  position: fixed;           /* always visible, bottom-right */
+  bottom: 24px;
+  right: 20px;
+  z-index: 200;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,123,255,0.4);
+}
+
+.help-btn:hover {
+  background-color: #0056cc;
+}
+
+.black-bottom {
+  position: static;          /* default flow */
+  width: 100%;
+  height: 1200px;
+  background-color:white;
+  margin-top: 40px;
+}

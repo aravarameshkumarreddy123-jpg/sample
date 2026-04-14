@@ -1,0 +1,135 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background-color: #0a1f44;
+    color: #fff;
+}
+header{
+    display: flex;
+    gap: 50px;
+    justify-content: end;
+    padding: 15px 5%;
+}
+.logo{
+    color: #4da6ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+.logo > span{
+    background-color: #4da6ff;
+    color: white;
+    padding: 5px;
+    margin: 5px;
+    border-radius: 5px;
+}
+nav >a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 18px;
+}
+nav >a:hover{
+    color: #4da6ff;
+}
+.btn{
+    background-color: #4da6ff;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 5%;
+    flex-wrap: wrap;
+}
+.hero-img {
+    flex: 1 1 400px;
+    text-align: center;
+    position: relative;
+}
+
+.hero-img img {
+    width: 80%;
+    max-width: 420px;
+    filter: drop-shadow(0 0 30px rgba(77,166,255,0.5));
+}
+
+.hero-img::before {
+    content: "";
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(77,166,255,0.3), transparent);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: -1;
+}
+
+.nav-right {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 50px;
+}
+.moon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: white;
+    color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.social >i {
+    margin-right: 12px;
+    color: #4da6ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.social i:hover {
+    transform: scale(1.2);
+}
+
+.content{
+    flex: 1 1 400px;
+    min-width: 280px;
+}
+.content > h1{
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+h2{
+    font-size: 36px;
+    color: #4da6ff;
+}
+
+.content > p{
+    font-size: 18px;
+    color:#ccc;
+    margin-bottom: 30px;
+}
+.buttons > button{
+    margin-right: 10px;
+    margin-top: 10px;
+}
+.image{
+    flex: 1 1 400px;
+    text-align: center;
+}
+.image >img{
+    width: 80%;
+    max-width: 400px;
+    
+}

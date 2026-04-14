@@ -1,0 +1,156 @@
+header{
+    background-color: #271fcc;
+    text-align: center;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo{
+  color: white;
+  font-size:25px;
+  padding:10px;
+}
+*{
+    font-family: Arial, Helvetica, sans-serif;
+  text-align:center;
+}
+nav > ul{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style:none;
+}
+nav > ul>li > a{
+   text-decoration:none;
+    color: white;
+    padding:10px;
+}
+.hero{
+    background-image: url(https://w0.peakpx.com/wallpaper/562/21/HD-wallpaper-world-most-beautiful-lake-most-beautiful-places-in-the-for-your-mobile-tablet-explore-world-world-of-tanks.jpg);
+    background-size: cover;
+    background-position: center;
+    padding: 50px;
+    color: white;
+}
+.destination-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.destination{
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    border-radius: 5px;
+}
+.package-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.packages ,.contact{
+    background-color: #ededed;
+    padding:10px;
+}
+.package{
+    background-color: white;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    border-radius: 5px;
+    width: 250px;
+}
+.price{
+    font-size: 18px;
+    color: #1f0fb4c1;
+}
+.package button{
+    background-color: #1f0fb4c1;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.gallery-list{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
+}
+.gallery-item > img{
+    height: 150px;
+    width: 300px;
+    object-fit: cover;
+    margin: 5px;
+}
+.contact{
+    padding: 15px;
+}
+input,textarea{
+  width:550px;
+  text-align:start;
+  padding:18px;
+}
+button{
+    background-color: #dde109;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+.contact > form >button{
+    background-color: #271fcc;
+    color: white;
+    border: none;
+    width: 600px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+footer{
+    background-color: #271fcc;
+    color: white;  
+    text-align: center;
+    padding: 8px;
+}
+@media (max-width: 768px) {
+    .destination-list{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .gallery-list {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .contact form {
+        width: 80%;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .hero {
+        height: 60vh;
+    }
+
+    .gallery-list {
+        grid-template-columns: 1fr;
+    }
+
+    .contact form {
+        width: 100%;
+    }
+}

@@ -1,0 +1,23 @@
+
+.ball{
+    height:100px;
+    width:100px;
+    background-color:skyblue;
+    border-radius:50px;
+    display: grid;
+    justify-self: center;
+    align-items: center;
+    grid-row: center;
+    animation:bounce 1s infinite;
+}
+@keyframes bounce {
+    0% {
+        transform: translateY(100px);
+    }
+    100% {
+        transform: translateY(100px);
+    }
+    50% {
+        transform: translateY(500px);
+    }
+}
